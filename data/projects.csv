@@ -1,0 +1,6 @@
+project_id,project_name,sector,contract_type,budget_m,actuals_m,pct_complete,planned_pct_complete,start_date,planned_end,forecast_end,period
+P001,Riverside Hospital Expansion,Healthcare,GMP,145.0,89.2,61,68,2023-03-01,2025-06-30,2025-09-15,2024-12
+P002,Metro Rail Station Upgrades,Transportation,Lump Sum,87.5,42.1,48,52,2023-07-01,2025-12-31,2026-01-20,2024-12
+P003,Central Water Treatment Plant,Utilities,Cost-Plus,210.0,95.4,45,45,2022-11-01,2026-03-31,2026-03-31,2024-12
+P004,Airport Terminal C Expansion,Transportation,GMP,320.0,201.3,63,58,2022-06-01,2025-09-30,2025-08-15,2024-12
+P005,Public Safety HQ Building,Government,Lump Sum,52.0,38.9,75,70,2023-01-01,2025-04-30,2025-05-10,2024-12
